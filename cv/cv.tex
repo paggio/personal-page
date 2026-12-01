@@ -156,8 +156,8 @@ by habit.\par}
         platform in \kw{Terraform}: a customer-managed-VPC workspace per environment on a shared
         \kw{Unity Catalog} metastore, back-end \kw{PrivateLink} and Object-Locked audit logs, all deployed through
         \kw{GitHub Actions} (OIDC, tflint, checkov).
-  \item Authored the \kw{AWS Landing Zone Accelerator} changes Databricks needed in a locked-down
-        multi-account organisation: scoped RCP exceptions, private VPC endpoints.
+  \item Authored the \kw{AWS Landing Zone Accelerator} changes needed to run Databricks inside
+        a locked-down, multi-account AWS organisation.
 \end{itemize}
 \end{tlentry}
 
@@ -166,8 +166,9 @@ by habit.\par}
 \subrole{Senior Data Engineer}
 \begin{itemize}
   \item Designed and implemented a new data platform from the ground up: Aurora RDS snapshots
-        loaded into \kw{Redshift} via \kw{ECS} and \kw{Step Functions}, modelled in \kw{DBT},
-        improving scalability and data access across teams.
+        loaded into \kw{Redshift} via \kw{ECS} and \kw{Step Functions}, modelled in \kw{DBT}.
+        Owned ingestion, transformation and orchestration end to end on \kw{terabyte-scale}
+        production data, improving scalability and data access across teams.
   \item Built an internal \kw{Python} package to streamline data workflows and governance, and
         let engineers query product databases directly through Redshift.
   \item Experimented with \kw{MCP} servers and clients for LLM-based natural-language querying
@@ -187,6 +188,7 @@ by habit.\par}
 \begin{itemize}
   \item Built and maintained data streams on Azure with \kw{Databricks}, \kw{Data Factory},
         \kw{Delta Lake} and \kw{MongoDB}, delivered through Azure DevOps.
+  \item Integrated a \kw{Spark} job consuming events from \kw{Kafka}.
 \end{itemize}
 \end{tlentry}
 
@@ -201,16 +203,16 @@ by habit.\par}
 \begin{minipage}[t]{0.345\textwidth}
 \raggedright
 \cvsection{02}{Key Skills}
-\skillgroup{Data platform}{\chip{Python} \chip{SQL} \chip{Spark} \chip{Databricks}
-  \chip{Iceberg} \chip{Delta Lake} \chip{DBT} \chip{Airflow} \chip{Trino}}
+\skillgroup{Data platform}{\chip{Spark} \chip{Databricks} \chip{DBT} \chip{Airflow}
+  \chip{Trino} \chip{Kafka} \chip{Iceberg} \chip{Delta Lake} \chip{Python} \chip{SQL}}
 \skillgroup{AI \& services}{\chip{LangGraph} \chip{LangChain} \chip{MCP} \chip{Bedrock}
-  \chip{RAG} \chip{Phoenix / OTel} \chip{FastAPI} \chip{GraphQL} \chip{C\# / .NET} \chip{SDD}}
+  \chip{RAG} \chip{Phoenix / OTel} \chip{FastAPI} \chip{GraphQL} \chip{SDD} \chip{C\# / .NET}}
 \skillgroup{Infra \& DevOps}{\chip{Terraform} \chip{Kubernetes} \chip{Helm} \chip{Docker}
   \chip{GitHub Actions} \chip{Prometheus} \chip{Grafana}}
 \skillgroup{AWS}{\chip{PrivateLink} \chip{KMS} \chip{EMR} \chip{Redshift} \chip{Athena}
   \chip{Glue} \chip{S3} \chip{ECS} \chip{EKS} \chip{Lambda} \chip{Step Functions}}
 \skillgroup{Azure \& stores}{\chip{Data Factory} \chip{Data Lake} \chip{Synapse} \chip{Purview}
-  \chip{PostgreSQL} \chip{MongoDB} \chip{OpenSearch} \chip{SQS} \chip{RabbitMQ}}
+  \chip{PostgreSQL} \chip{MySQL} \chip{MongoDB} \chip{OpenSearch} \chip{SQS} \chip{RabbitMQ}}
 
 \vspace{2pt}
 \cvsection{03}{Education}
