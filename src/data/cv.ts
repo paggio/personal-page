@@ -40,7 +40,7 @@ export const experience: ExperienceEntry[] = [
     description: [
       "I help clients build modern, scalable **Databricks** platforms with solid CI/CD foundations: AI-ready from day one and shipped faster with AI-native developer tooling.",
       "For a UK healthcare provider I designed and built, end to end, a **Databricks on AWS** platform in **Terraform**: a customer-managed-VPC workspace per environment on a shared **Unity Catalog** metastore, back-end **PrivateLink** and Object-Locked audit logs, all deployed through **GitHub Actions** (OIDC, tflint, checkov).",
-      "Authored the **AWS Landing Zone Accelerator** changes Databricks needed in a locked-down multi-account organisation: scoped RCP exceptions, private VPC endpoints.",
+      "Authored the **AWS Landing Zone Accelerator** changes needed to run Databricks inside a locked-down, multi-account AWS organisation.",
     ],
     tags: ["Databricks", "Terraform", "Unity Catalog", "AWS LZA", "PrivateLink", "GitHub Actions", "DBT", "LangGraph"],
   },
@@ -55,7 +55,7 @@ export const experience: ExperienceEntry[] = [
       {
         title: "Senior Data Engineer",
         bullets: [
-          "Designed and implemented a new data platform from the ground up, integrating Aurora RDS, **Redshift**, **DBT**, S3, **ECS** and **Step Functions**: automated Aurora snapshots loaded into Redshift and modelled in DBT, improving scalability and data accessibility across teams.",
+          "Designed and implemented a new data platform from the ground up, integrating Aurora RDS, **Redshift**, **DBT**, S3, **ECS** and **Step Functions**: automated Aurora snapshots loaded into Redshift and modelled in DBT, improving scalability and data accessibility across teams. Owned ingestion, transformation and orchestration end to end on **terabyte-scale** production data.",
           "Built an internally maintained **Python** package to streamline data workflows and governance.",
           "Enabled engineers to query product databases directly through Redshift, reducing their dependency on centralised data teams.",
           "Experimented with **MCP** servers and clients exposing data tools for LLM-based natural-language querying of Redshift, deployed as Python microservices on **Kubernetes** to bridge AI-assisted data retrieval and production systems.",
@@ -81,8 +81,9 @@ export const experience: ExperienceEntry[] = [
     location: "Milano, IT",
     description: [
       "Developed and maintained Illimity's data streams on Azure with **Databricks**, **Data Factory**, **Delta Lake** and **MongoDB**, with all workflows managed through Azure DevOps.",
+      "Integrated a **Spark** job consuming events from **Kafka**.",
     ],
-    tags: ["Databricks", "Azure Data Factory", "Delta Lake", "MongoDB", "Azure DevOps"],
+    tags: ["Databricks", "Azure Data Factory", "Delta Lake", "MongoDB", "Kafka", "Azure DevOps"],
   },
   {
     title: "Doctoral Student",
@@ -106,11 +107,11 @@ export interface SkillGroup {
 export const skills: SkillGroup[] = [
   {
     category: "Data Platform",
-    items: ["Python", "SQL", "Spark", "Databricks", "Iceberg", "Delta Lake", "DBT", "Airflow", "Trino"],
+    items: ["Spark", "Databricks", "DBT", "Airflow", "Trino", "Kafka", "Iceberg", "Delta Lake", "Python", "SQL"],
   },
   {
     category: "AI & Services",
-    items: ["LangGraph", "LangChain", "MCP", "Bedrock", "RAG", "Phoenix / OTel", "FastAPI", "GraphQL", "C# / .NET", "SDD"],
+    items: ["LangGraph", "LangChain", "MCP", "Bedrock", "RAG", "Phoenix / OTel", "FastAPI", "GraphQL", "SDD", "C# / .NET"],
   },
   {
     category: "Infra & DevOps",
@@ -126,7 +127,7 @@ export const skills: SkillGroup[] = [
   },
   {
     category: "Stores & Messaging",
-    items: ["PostgreSQL", "MongoDB", "OpenSearch", "SQS", "RabbitMQ"],
+    items: ["PostgreSQL", "MySQL", "MongoDB", "OpenSearch", "SQS", "RabbitMQ"],
   },
 ];
 
